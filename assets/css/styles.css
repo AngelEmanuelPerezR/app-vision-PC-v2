@@ -1,0 +1,45 @@
+.video-wrap {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+  min-height: 360px;
+}
+#canvas {
+  display: block;
+  width: 100%;
+}
+.metric {
+  padding: .5rem 0;
+}
+.metric-label {
+  font-size: .9rem;
+  color: #6c757d;
+}
+.metric-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+.log {
+  height: 160px;
+  overflow: auto;
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: .5rem;
+  padding: .5rem;
+  white-space: pre-wrap;
+}
+
+/* Sticky footer */
+html, body { height: 100%; }
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1 0 auto; }
+
+/* Si quieres forzar que el footer empuje hacia abajo,
+   usa esta clase en el <footer> y sobrescribe cualquier mt-* de Bootstrap */
+.footer-stick { margin-top: auto !important; }
